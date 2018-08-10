@@ -2,7 +2,7 @@
 <p> </p>
 <h1>1. Descarga</h1>
 <p> Ingresamos a la url: http://wps-community.org/downloads</p>
-<p>Antes de descargar debemos tener presente que versión de ubuntu (32bits/64bits) tenemos instalado en el computador, para esto hacemos clic en la barra de opciones del lado izquierdo en el icono de la tuerca:</p>
+<p>Antes de descargar debemos tener presente que versión de ubuntu (32bits/64bits) tenemos instalado en el computador, para esto hacemos clic en la barra de opciones del lado izquierdo en el icono de la tuerca</p>
 <p><img src="https://archivoprensa.cinep.org.co:12443/ti/front/document.send.php?docid=163" alt="" width="338" height="1047" /></p>
 <p>en la ventana que se abre hacemos clic en la parte inferior sobre el icono de la tuerca que se llama "Detalles"</p>
 <p><img src="https://archivoprensa.cinep.org.co:12443/ti/front/document.send.php?docid=164" alt="" width="108" height="99" /></p>
